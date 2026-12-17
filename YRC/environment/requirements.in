@@ -1,0 +1,23 @@
+# The official release requires these versions of TensorFlow and SciPy.
+tensorflow-gpu==2.5.0
+scipy==1.7.1
+
+# Keep NumPy in TensorFlow's supported range. The OpenCV wheel also supports it.
+numpy==1.19.5
+opencv-python==4.5.5.64
+imageio==2.27.0
+tifffile==2021.11.2
+Pillow==9.5.0
+h5py==3.1.0
+
+# Newer protobuf and TensorBoard builds break the legacy TensorFlow stack.
+protobuf==3.20.3
+tensorboard==2.5.0
+Werkzeug==1.0.1
+
+pytest==8.3.5
+
+# Retain TensorBoard's pkg_resources dependency and pytest support on Python 3.9.
+setuptools==80.9.0
+wheel==0.45.1
+exceptiongroup==1.2.2

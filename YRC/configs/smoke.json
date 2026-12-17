@@ -1,0 +1,1 @@
+{"iterations": 10, "batch_size": 1, "test_interval": 10, "valid_interval": 10}

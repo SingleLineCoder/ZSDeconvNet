@@ -1,0 +1,9 @@
+.conda/
+YRC/results/
+YRC/.local/
+__pycache__/
+.pytest_cache/
+scratch/
+*.pyc
+YRC/configs/*.local.json
+*.whl
